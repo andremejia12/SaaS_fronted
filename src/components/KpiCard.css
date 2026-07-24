@@ -1,0 +1,49 @@
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  flex: 1;
+}
+
+.kpi-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.kpi-card__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.kpi-card__icon {
+  font-size: 15px;
+}
+
+.kpi-card__bottom {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.kpi-card__value {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.kpi-card__trend--down {
+  color: var(--success);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.kpi-card__trend--up {
+  color: var(--danger);
+  font-size: 16px;
+  font-weight: 600;
+}

@@ -1,0 +1,22 @@
+.billing-tabs { display: flex; gap: 8px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+.billing-tabs button { border: 0; border-radius: 6px; padding: 8px 16px; background: transparent; color: var(--text-secondary); cursor: pointer; font-weight: 600; }
+.billing-tabs button.is-active { background: var(--teal-500); color: white; }
+.billing-error { padding: 12px 14px; border-radius: 8px; background: var(--danger-bg); color: var(--danger); }
+.billing-toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+.billing-toolbar input, .billing-toolbar select { min-height: 38px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 7px; background: var(--surface); color: var(--text-primary); }
+.billing-toolbar input[type="search"] { min-width: 230px; flex: 1; }
+.billing-button { min-height: 38px; padding: 8px 13px; border: 0; border-radius: 7px; background: var(--teal-500); color: white; cursor: pointer; font-weight: 600; }
+.billing-button:disabled { cursor: not-allowed; opacity: .5; }
+.billing-button--secondary { border: 1px solid var(--border); background: var(--surface); color: var(--text-primary); }
+.billing-table-wrap { overflow-x: auto; }
+.billing-empty { padding: 22px !important; text-align: center; color: var(--text-secondary) !important; }
+.billing-link { border: 0; padding: 0; background: none; color: var(--teal-600); cursor: pointer; font: inherit; font-weight: 600; white-space: nowrap; }
+.billing-pagination { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 4px; color: var(--text-secondary); font-size: 13px; }
+.billing-pagination div { display: flex; gap: 8px; }
+.billing-pagination button { border: 1px solid var(--border); border-radius: 6px; padding: 7px 12px; background: var(--surface); color: var(--text-primary); cursor: pointer; }
+.billing-pagination button:disabled { cursor: not-allowed; opacity: .45; }
+
+@media (max-width: 700px) {
+  .billing-toolbar--filters > * { width: 100%; }
+  .billing-pagination { align-items: flex-start; flex-direction: column; }
+}

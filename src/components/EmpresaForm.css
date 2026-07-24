@@ -1,0 +1,116 @@
+.empresa-form-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0 24px;
+}
+
+.empresa-form-card {
+  width: 100%;
+  max-width: 640px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 30px 30px;
+}
+
+.empresa-form-card h2 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 20px;
+}
+
+.empresa-form-error {
+  background: var(--danger-bg);
+  color: var(--danger);
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.empresa-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.empresa-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.empresa-form-group label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.empresa-form-group input,
+.empresa-form-group select,
+.empresa-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  outline: none;
+}
+
+.empresa-form-group textarea {
+  resize: vertical;
+  font-family: var(--font-body);
+}
+
+.empresa-form-group input:focus,
+.empresa-form-group select:focus,
+.empresa-form-group textarea:focus {
+  border-color: var(--teal-500);
+}
+
+.empresa-form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.empresa-form-btn-primary,
+.empresa-form-btn-secondary {
+  flex: 1;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 11px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empresa-form-btn-primary {
+  background: var(--teal-500);
+  color: #ffffff;
+}
+
+.empresa-form-btn-primary:hover:not(:disabled) {
+  background: var(--teal-600);
+}
+
+.empresa-form-btn-primary:disabled,
+.empresa-form-btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empresa-form-btn-secondary {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}

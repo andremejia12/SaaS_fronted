@@ -1,0 +1,32 @@
+:root {
+  /* Brand */
+  --navy-900: #0b1330;
+  --navy-800: #0f1b3d;
+  --navy-700: #16264f;
+  --teal-600: #0d9488;
+  --teal-500: #14b8a6;
+  --teal-050: #e6f7f4;
+
+  /* Semantic */
+  --success: #16a34a;
+  --success-bg: #e8f7ee;
+  --danger: #dc2626;
+  --danger-bg: #fdecec;
+
+  /* Neutrals */
+  --bg-page: #f5f6f8;
+  --surface: #ffffff;
+  --border: #e5e7eb;
+  --text-primary: #1b2338;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  /* Type */
+  --font-display: 'Poppins', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --sidebar-w: 240px;
+}

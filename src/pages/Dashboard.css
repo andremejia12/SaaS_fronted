@@ -1,0 +1,87 @@
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg-page);
+  font-family: var(--font-body);
+}
+
+.dashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dashboard-content {
+  padding: 28px 32px 40px;
+}
+
+.dashboard-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 24px;
+}
+
+.dashboard-kpis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.dashboard-kpis > * {
+  min-width: 210px;
+}
+
+.dashboard-chart-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px 8px;
+}
+
+.dashboard-chart-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.dashboard-chart-card__legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--teal-500);
+  display: inline-block;
+}
+
+.dashboard-tooltip {
+  background: var(--navy-800);
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.dashboard-tooltip__month {
+  margin: 0 0 2px;
+  color: #b8c0d9;
+}
+
+.dashboard-tooltip__value {
+  margin: 0;
+  font-weight: 600;
+}
+
+.dashboard-updated {
+  text-align: right;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 16px;
+}
